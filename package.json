@@ -1,0 +1,31 @@
+{
+  "name": "noah-larsen-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22 <24"
+  },
+  "scripts": {
+    "dev": "npx -y node@22 node_modules/next/dist/bin/next dev",
+    "build": "npx -y node@22 node_modules/next/dist/bin/next build",
+    "start": "npx -y node@22 node_modules/next/dist/bin/next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "framer-motion": "latest",
+    "lucide-react": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest"
+  }
+}
